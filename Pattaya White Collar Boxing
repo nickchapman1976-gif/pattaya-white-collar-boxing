@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pattaya White Collar Boxing — Interest List</title>
+  <meta name="description" content="No experience needed. 8 weeks of free training. Fight-night experience. Charity fundraising. Join the interest list for Pattaya White Collar Boxing." />
+  <style>
+    :root{
+      --bg:#0b0d12;
+      --card:#121827;
+      --muted:#9aa6b2;
+      --text:#f3f6fb;
+      --accent:#ffd166;
+      --accent2:#ef476f;
+      --line:#263248;
+      --ok:#06d6a0;
+      --shadow: 0 16px 50px rgba(0,0,0,.45);
+      --radius: 16px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      background: radial-gradient(1000px 600px at 20% 0%, rgba(239,71,111,.18), transparent 55%),
+                  radial-gradient(900px 700px at 90% 20%, rgba(255,209,102,.16), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.4;
+    }
+    a{color:inherit}
+    .wrap{max-width:1080px;margin:0 auto;padding:24px}
+    .topbar{
+      display:flex;align-items:center;justify-content:space-between;gap:12px;
+      padding:10px 0 22px;border-bottom:1px solid rgba(38,50,72,.55);
+    }
+    .brand{display:flex;gap:10px;align-items:center}
+    .badge{
+      width:40px;height:40px;border-radius:12px;
+      background: linear-gradient(135deg, rgba(255,209,102,.25), rgba(239,71,111,.25));
+      border:1px solid rgba(255,209,102,.35);
+      display:grid;place-items:center;
+      box-shadow: 0 10px 30px rgba(0,0,0,.35);
+      font-weight:800;
+    }
+    .brand h1{font-size:14px;margin:0;font-weight:800;letter-spacing:.3px}
+    .brand p{margin:0;color:var(--muted);font-size:12px}
+    .ctaRow{display:flex;gap:10px;flex-wrap:wrap}
+    .btn{
+      padding:10px 14px;border-radius:12px;border:1px solid rgba(38,50,72,.9);
+      background: rgba(18,24,39,.75);
+      color:var(--text);text-decoration:none;font-weight:700;font-size:13px;
+      transition: transform .12s ease, border-color .12s ease, background .12s ease;
+      display:inline-flex;align-items:center;gap:8px;
+    }
+    .btn:hover{transform: translateY(-1px);border-color: rgba(255,209,102,.6)}
+    .btn.primary{
+      background: linear-gradient(135deg, rgba(255,209,102,.95), rgba(239,71,111,.9));
+      border: none;color:#111;
+    }
+    .hero{
+      display:grid;
+      grid-template-columns: 1.25fr .75fr;
+      gap:18px;
+      padding:26px 0;
+      align-items:stretch;
+    }
+    @media (max-width: 920px){ .hero{grid-template-columns:1fr} }
+    .card{
+      background: rgba(18,24,39,.72);
+      border: 1px solid rgba(38,50,72,.9);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    .cardInner{padding:22px}
+    .kicker{
+      display:inline-flex;gap:10px;align-items:center;
+      padding:8px 12px;border-radius:999px;
+      border:1px solid rgba(255,209,102,.35);
+      background: rgba(255,209,102,.07);
+      color: var(--accent);
+      font-weight:800;font-size:12px;letter-spacing:.3px;
+    }
+    .headline{margin:14px 0 10px;font-size:38px;line-height:1.05;font-weight:900}
+    @media (max-width: 520px){ .headline{font-size:32px} }
+    .sub{margin:0 0 14px;color:rgba(243,246,251,.88);font-size:16px;max-width:56ch}
+    .bullets{display:grid;gap:10px;margin-top:14px}
+    .bullet{
+      display:flex;gap:10px;align-items:flex-start;
+      padding:12px;border-radius:14px;
+      border:1px solid rgba(38,50,72,.75);
+      background: rgba(11,13,18,.35);
+    }
+    .tick{
+      width:22px;height:22px;border-radius:8px;
+      background: rgba(6,214,160,.12);
+      border:1px solid rgba(6,214,160,.35);
+      display:grid;place-items:center;color:var(--ok);
+      flex: 0 0 auto;
+      margin-top:1px;
+    }
+    .bullet b{display:block}
+    .muted{color:var(--muted)}
+    .formTitle{font-size:16px;margin:0 0 6px;font-weight:900}
+    form{display:grid;gap:10px;margin-top:10px}
+    label{font-size:12px;color:var(--muted);font-weight:700}
+    input, select, textarea{
+      width:100%;
+      padding:12px 12px;
+      border-radius:12px;
+      border:1px solid rgba(38,50,72,.95);
+      background: rgba(11,13,18,.55);
+      color: var(--text);
+      outline:none;
+    }
+    input:focus, select:focus, textarea:focus{border-color: rgba(255,209,102,.7)}
+    textarea{min-height:82px;resize:vertical}
+    .fine{font-size:12px;color:var(--muted);margin:8px 0 0}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    @media (max-width: 520px){ .grid2{grid-template-columns:1fr} }
+    .section{padding:16px 0}
+    .section h2{margin:0 0 10px;font-size:20px;font-weight:900}
+    .section .cols{
+      display:grid;grid-template-columns:1fr 1fr;gap:14px;
+    }
+    @media (max-width: 920px){ .section .cols{grid-template-columns:1fr} }
+    .mini{
+      padding:16px;border-radius:16px;border:1px solid rgba(38,50,72,.9);
+      background: rgba(18,24,39,.55);
+    }
+    .mini h3{margin:0 0 8px;font-size:14px;font-weight:900}
+    .mini p{margin:0;color:rgba(243,246,251,.86)}
+    .divider{height:1px;background: rgba(38,50,72,.7);margin:14px 0}
+    footer{padding:20px 0 36px;color:var(--muted);font-size:12px}
+    .tagline{font-weight:800;color:rgba(243,246,251,.8)}
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">
+        <div class="badge">P</div>
+        <div>
+          <h1>Pattaya White Collar Boxing</h1>
+          <p>Interest list • first-time fighters • charity fight night</p>
+        </div>
+      </div>
+      <div class="ctaRow">
+        <a class="btn" href="#how-it-works">How it works</a>
+        <a class="btn primary" href="#register">Join the interest list</a>
+      </div>
+    </div>
+
+    <div class="hero">
+      <!-- HERO LEFT -->
+      <div class="card">
+        <div class="cardInner">
+          <div class="kicker">NO EXPERIENCE NEEDED • 8 WEEKS • FIGHT NIGHT</div>
+          <h2 class="headline">Train. Transform. <br/>Step into the ring.</h2>
+          <p class="sub">
+            We’re bringing a <b>White Collar Boxing</b> style experience to Pattaya — built for everyday people who want a real challenge,
+            a proper event atmosphere, and a night they’ll never forget.
+          </p>
+
+          <div class="bullets">
+            <div class="bullet">
+              <div class="tick">✓</div>
+              <div>
+                <b>8 weeks of training (2 sessions / week)</b>
+                <div class="muted">Beginner-friendly coaching. You’ll learn the basics safely and properly.</div>
+              </div>
+            </div>
+            <div class="bullet">
+              <div class="tick">✓</div>
+              <div>
+                <b>Fair matchmaking</b>
+                <div class="muted">Matched by size, ability & confidence — not ego.</div>
+              </div>
+            </div>
+            <div class="bullet">
+              <div class="tick">✓</div>
+              <div>
+                <b>Real fight-night production</b>
+                <div class="muted">Lights, crowd, ring, refs — the full experience.</div>
+              </div>
+            </div>
+            <div class="bullet">
+              <div class="tick">✓</div>
+              <div>
+                <b>Fight for a cause</b>
+                <div class="muted">Each fighter raises funds for a charity of their choice (or a partnered cause).</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <p class="tagline">This isn’t about being a fighter. It’s about proving something to yourself.</p>
+          <p class="fine">Not a commitment yet — this page is just to measure interest and build the first intake list.</p>
+        </div>
+      </div>
+
+      <!-- HERO RIGHT: FORM -->
+      <div class="card" id="register">
+        <div class="cardInner">
+          <h3 class="formTitle">Join the Interest List</h3>
+          <p class="muted" style="margin:0 0 10px;">
+            Drop your details and we’ll message you with dates, gym location, and next steps.
+          </p>
+
+          <!--
+            IMPORTANT:
+            Replace the form action with your form handler:
+            - Mailchimp / ConvertKit embed
+            - Google Forms (use their embed or script)
+            - Typeform embed
+            - Your website backend endpoint
+          -->
+          <form action="#" method="post">
+            <div class="grid2">
+              <div>
+                <label for="name">Full name</label>
+                <input id="name" name="name" type="text" placeholder="Your name" required />
+              </div>
+              <div>
+                <label for="phone">WhatsApp number</label>
+                <input id="phone" name="phone" type="tel" placeholder="+66..." required />
+              </div>
+            </div>
+
+            <div class="grid2">
+              <div>
+                <label for="email">Email (optional)</label>
+                <input id="email" name="email" type="email" placeholder="you@email.com" />
+              </div>
+              <div>
+                <label for="level">Experience level</label>
+                <select id="level" name="level" required>
+                  <option value="" disabled selected>Select one</option>
+                  <option>Complete beginner</option>
+                  <option>Some fitness, no boxing</option>
+                  <option>Have trained boxing before</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid2">
+              <div>
+                <label for="goal">What’s your main reason?</label>
+                <select id="goal" name="goal" required>
+                  <option value="" disabled selected>Select one</option>
+                  <option>Personal challenge</option>
+                  <option>Fitness / weight loss</option>
+                  <option>Confidence / mindset</option>
+                  <option>Charity / meaning</option>
+                  <option>Just want the experience</option>
+                </select>
+              </div>
+              <div>
+                <label for="tickets">Could you sell 20 tickets?</label>
+                <select id="tickets" name="tickets" required>
+                  <option value="" disabled selected>Select one</option>
+                  <option>Yes — easily</option>
+                  <option>Probably</option>
+                  <option>Not sure</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="notes">Anything we should know? (optional)</label>
+              <textarea id="notes" name="notes" placeholder="Injuries, schedule constraints, preferred charity, etc."></textarea>
+            </div>
+
+            <button class="btn primary" type="submit" style="justify-content:center; padding:12px 14px;">
+              Join the interest list
+            </button>
+
+            <p class="fine">
+              By submitting, you agree to be contacted via WhatsApp/SMS. We won’t spam you.
+            </p>
+          </form>
+
+          <div class="divider"></div>
+
+          <p class="muted" style="margin:0;">
+            Want to chat first? Message <b>“BOXING”</b> on WhatsApp and we’ll send details.
+          </p>
+          <!-- Replace with your WhatsApp click-to-chat link if you want:
+            <a class="btn" href="https://wa.me/66XXXXXXXXX?text=BOXING" target="_blank" rel="noopener">Message on WhatsApp</a>
+          -->
+        </div>
+      </div>
+    </div>
+
+    <div class="section" id="how-it-works">
+      <h2>How it works</h2>
+      <div class="cols">
+        <div class="mini">
+          <h3>1) Register interest</h3>
+          <p>We collect names and confirm numbers for the first intake. No pressure, no commitment yet.</p>
+        </div>
+        <div class="mini">
+          <h3>2) 8-week training camp</h3>
+          <p>Two sessions per week. Learn fundamentals, fitness, sparring (controlled), and confidence-building.</p>
+        </div>
+        <div class="mini">
+          <h3>3) Matchmaking</h3>
+          <p>We pair fighters fairly and safely based on size, attitude, and ability — not bravado.</p>
+        </div>
+        <div class="mini">
+          <h3>4) Fight night</h3>
+          <p>A proper ring, officials, crowd, and production. Fighters must sell <b>20 tickets</b> to compete.</p>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="cols">
+        <div class="mini">
+          <h3>Tickets & seating</h3>
+          <p>
+            Proposed pricing:<br/>
+            <b>Ringside 2,000 THB</b> • <b>1,500 THB</b> • <b>1,000 THB</b> • Standing <b>500 THB</b>
+          </p>
+        </div>
+        <div class="mini">
+          <h3>Charity</h3>
+          <p>
+            Each fighter raises funds for a charity of their choice (or we select an official partnered cause).
+            Charity gives purpose — and makes it easier to rally support.
+          </p>
+        </div>
+      </div>
+
+      <p class="fine" style="margin-top:12px;">
+        Note: Final venue, dates, medicals, and safety requirements will be confirmed based on intake and local compliance.
+      </p>
+    </div>
+
+    <footer>
+      <div class="divider"></div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;">
+        <div>
+          <div><b>Pattaya White Collar Boxing</b></div>
+          <div>Built for beginners • Built for experience • Built for purpose</div>
+        </div>
+        <div>
+          <div>© <span id="year"></span> • Interest list landing page</div>
+          <div class="muted">Replace branding + links before publishing.</div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
